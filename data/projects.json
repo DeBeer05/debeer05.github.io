@@ -1,5 +1,38 @@
 [
     {
+        "slug": "jarvis",
+        "title": "J.A.R.V.I.S. — persoonlijke AI-assistent",
+        "description": "AI-assistent in ontwikkeling met chat en Nederlandse spraak, gedeeld gespreksgeheugen en apps voor Windows en Android.",
+        "longDescription": "Met J.A.R.V.I.S. werk ik aan een persoonlijke AI-assistent die gesprekken, context en praktische taken samenbrengt. Een centrale Python/FastAPI-server verbindt een Windows-client en een native Android-app. Lokale AI via Ollama, spraakherkenning en spraaksynthese maken chat en gesproken gesprekken mogelijk. Mijn uitbreidingen richten zich op gedeeld SQLite-geheugen, apparaatkoppeling, expliciete rechten en goedkeuring voor gevoelige acties. Ik optimaliseer ook de reactiesnelheid en het geheugengebruik met een toekomstige mini-pc met 8 GB RAM als uitgangspunt; die migratie is nog niet uitgevoerd. Het project is nog in ontwikkeling en bouwt voort op Mark-LVII van FatihMakes, onder de CC BY-NC 4.0-licentie.",
+        "tags": [
+            "Python",
+            "AI",
+            "API",
+            "Android",
+            "Kotlin"
+        ],
+        "learnings": [
+            "Een centrale backend verbinden met Windows- en Android-clients",
+            "Lokale taalmodellen, spraakherkenning en spraaksynthese combineren",
+            "Gesprekscontext en geheugen bewaren met SQLite",
+            "Apparaatrechten en expliciete goedkeuring voor gevoelige acties ontwerpen",
+            "Streaming en spraakverwerking meten en optimaliseren voor beperkt RAM"
+        ],
+        "stack": [
+            "Python",
+            "FastAPI",
+            "SQLite",
+            "Ollama / Qwen2.5",
+            "Whisper",
+            "Piper / Supertonic",
+            "PySide6",
+            "Kotlin / Jetpack Compose"
+        ],
+        "links": {
+            "repo": "https://github.com/DeBeer05/jarvis"
+        }
+    },
+    {
         "slug": "smartcarbon",
         "title": "SmartCarbon",
         "description": "CO₂-tracking ride registratie platform met dashboard en auth.",
