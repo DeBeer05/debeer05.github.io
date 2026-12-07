@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.R.V.I.S. | Personal AI Assistant</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: radial-gradient(ellipse at top, #102b3c, #050b12 65%);
+            color: #e0f2fe;
+            min-height: 100vh;
+            line-height: 1.7;
+        }
+
+        header {
+            text-align: center;
+            padding: 70px 20px 35px;
+        }
+
+        .reactor {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 35px;
+            border: 3px dashed #22d3ee;
+            border-radius: 50%;
+            box-shadow: 0 0 30px #0891b255;
+            animation: rotate 18s linear infinite;
+        }
+
+        .reactor::before {
+            content: "";
+            position: absolute;
+            inset: 14px;
+            border: 5px double #22d3ee;
+            border-radius: 50%;
+        }
+
+        .reactor::after {
+            content: "";
+            position: absolute;
+            inset: 36px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff, #22d3ee, #083344);
+            box-shadow: 0 0 30px #22d3ee;
+        }
+
+        @keyframes rotate {
+            to { transform: rotate(360deg); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reactor { animation: none; }
+        }
+
+        h1 {
+            color: #67e8f9;
+            font-size: clamp(32px, 7vw, 48px);
+            letter-spacing: 8px;
+            margin: 0;
+        }
+
+        h2 {
+            color: #67e8f9;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            max-width: 650px;
+            margin: 15px auto;
+        }
+
+        .status {
+            display: inline-block;
+            border: 1px solid #164e63;
+            border-radius: 20px;
+            padding: 5px 18px;
+            color: #22d3ee;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: #0b1823;
+            border: 1px solid #164e63;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px;
+        }
+
+        .feature {
+            background: #0b1823;
+            border: 1px solid #164e63;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .feature h3 {
+            color: #22d3ee;
+            margin-top: 0;
+        }
+
+        a {
+            color: #67e8f9;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="reactor" aria-hidden="true"></div>
+    <h1>J.A.R.V.I.S.</h1>
+    <p class="subtitle">
+        Jouw Assistent voor Regie, Vooruitdenken,
+        Informatie en Service
+    </p>
+    <span class="status">PERSONAL AI ASSISTANT</span>
+</header>
+
+<main>
+    <section>
+        <h2>Over JARVIS</h2>
+        <p>
+            JARVIS is een persoonlijke AI-assistent,
+            ontwikkeld door Berend Romijn voor eigen gebruik.
+            De assistent helpt bij het organiseren van
+            dagelijkse activiteiten, communicatie,
+            afspraken en informatie.
+        </p>
+        <p>
+            JARVIS is beschikbaar op Windows en Android
+            en ondersteunt natuurlijke Nederlandse
+            spraakinteractie.
+        </p>
+    </section>
+
+    <div class="features">
+        <article class="feature">
+            <h3>Agenda</h3>
+            <p>Afspraken bekijken, aanmaken, wijzigen
+            en beheren via Google Agenda.</p>
+        </article>
+
+        <article class="feature">
+            <h3>E-mail</h3>
+            <p>Gmail-berichten ophalen, samenvatten
+            en beheren op verzoek van de gebruiker.</p>
+        </article>
+
+        <article class="feature">
+            <h3>Communicatie</h3>
+            <p>Ondersteuning voor persoonlijke
+            communicatie via gekoppelde berichtendiensten.</p>
+        </article>
+
+        <article class="feature">
+            <h3>Spraakassistent</h3>
+            <p>Nederlandse spraakherkenning en
+            gesproken antwoorden.</p>
+        </article>
+
+        <article class="feature">
+            <h3>Dagelijkse briefings</h3>
+            <p>Overzichten van afspraken, berichten,
+            nieuws en weersinformatie.</p>
+        </article>
+
+        <article class="feature">
+            <h3>Intelligente meldingen</h3>
+            <p>Persoonlijke herinneringen,
+            verkeersinformatie en vertrekwaarschuwingen.</p>
+        </article>
+    </div>
+
+    <section style="margin-top: 20px;">
+        <h2>Google-integratie en privacy</h2>
+        <p>
+            JARVIS gebruikt Google OAuth om toegang
+            te verkrijgen tot Gmail en Google Agenda
+            nadat de gebruiker daarvoor toestemming
+            heeft gegeven.
+        </p>
+        <p>
+            Deze integraties ondersteunen het beheren
+            van persoonlijke e-mails en afspraken.
+            JARVIS is bedoeld voor persoonlijk gebruik
+            en wordt niet aangeboden als openbare dienst.
+        </p>
+        <p>
+            Meer informatie over gegevensverwerking
+            staat in de
+            <a href="privacy.html">privacyverklaring</a>.
+        </p>
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Ontwikkelaar: Berend Romijn</p>
+        <p>
+            <a href="mailto:berend2002@gmail.com">
+                berend2002@gmail.com
+            </a>
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>J.A.R.V.I.S. &copy; 2026 Berend Romijn</p>
+    <a href="privacy.html">Privacyverklaring</a>
+    &nbsp; | &nbsp;
+    <a href="/">Portfolio</a>
+</footer>
+
+</body>
+</html>
